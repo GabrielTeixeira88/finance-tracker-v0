@@ -5,7 +5,7 @@ their separate terms; see this directory's notices and the repository NOTICE.md.
 The program is supplied without warranty, as described in the applicable licenses.
 
 Public source repository:
-https://github.com/GabrielTeixeira88/Finance-Tracker
+https://github.com/GabrielTeixeira88/finance-tracker-v0
 
 This v0.14 distribution is the Git source tree, not a separately published binary
 or hosted service. Select the commit associated with your checkout/PR to obtain

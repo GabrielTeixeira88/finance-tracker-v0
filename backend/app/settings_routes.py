@@ -163,7 +163,7 @@ def about(request: Request):
         "name": "Finance Tracker",
         "version": __version__,
         "database": "SQLite",
-        "repository": "https://github.com/GabrielTeixeira88/Finance-Tracker",
+        "repository": "https://github.com/GabrielTeixeira88/finance-tracker-v0",
         "license": "AGPL-3.0-only (owner-authored code); third-party components retain "
         "their AGPL, GPL, MIT, OFL and other applicable licenses.",
         "deployment": "Local demo (fictional ledger)"
