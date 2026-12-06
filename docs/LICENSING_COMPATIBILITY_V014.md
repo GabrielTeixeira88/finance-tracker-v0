@@ -36,9 +36,9 @@ license is bundled at `frontend/public/licenses/Wealthfolio-AGPL-3.0.txt`.
 
 This is not solely a hypothetical v0.14 release concern. Read-only GitHub checks
 on this review date confirmed that public
-[main LICENSE](https://github.com/GabrielTeixeira88/Finance-Tracker/blob/main/LICENSE)
+[main LICENSE](https://github.com/GabrielTeixeira88/finance-tracker-v0/blob/main/LICENSE)
 contains the restrictive notice while public
-[main app-shell.tsx](https://github.com/GabrielTeixeira88/Finance-Tracker/blob/main/frontend/src/components/app-shell.tsx)
+[main app-shell.tsx](https://github.com/GabrielTeixeira88/finance-tracker-v0/blob/main/frontend/src/components/app-shell.tsx)
 identifies adapted AGPL code. These are observed facts, not a determination that
 every past distribution infringed. Counsel should assess existing source/build
 distributions and any corrective steps; this review does not rewrite history or

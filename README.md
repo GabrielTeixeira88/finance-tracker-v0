@@ -1,6 +1,6 @@
 # Finance Tracker
 
-[![CI (main)](https://github.com/GabrielTeixeira88/Finance-Tracker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/GabrielTeixeira88/Finance-Tracker/actions/workflows/ci.yml?query=branch%3Amain)
+[![CI (main)](https://github.com/GabrielTeixeira88/finance-tracker-v0/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/GabrielTeixeira88/finance-tracker-v0/actions/workflows/ci.yml?query=branch%3Amain)
 
 A **local-first, single-user personal finance and investment application** built
 with React/TypeScript, FastAPI and SQLite. It connects household spending, investment
